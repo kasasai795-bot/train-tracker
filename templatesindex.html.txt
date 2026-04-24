@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Train Tracker</title>
+</head>
+<body>
+    <h1>Train Tracking System</h1>
+
+    <form method="POST">
+        <input type="text" name="train_no" placeholder="Enter Train Number" required>
+        <button type="submit">Search</button>
+    </form>
+
+    {% if result %}
+        <h3>Result:</h3>
+        {% if result != "Train not found" %}
+            <p><b>Name:</b> {{ result.name }}</p>
+            <p><b>From:</b> {{ result.from }}</p>
+            <p><b>To:</b> {{ result.to }}</p>
+            <p><b>Status:</b> {{ result.status }}</p>
+            <p><b>Location:</b> {{ result.location }}</p>
+        {% else %}
+            <p>{{ result }}</p>
+        {% endif %}
+    {% endif %}
+</body>
+</html>

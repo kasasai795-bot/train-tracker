@@ -1,0 +1,16 @@
+{
+    "12727": {
+        "name": "Godavari Express",
+        "from": "Hyderabad",
+        "to": "Visakhapatnam",
+        "status": "Running",
+        "location": "Near Rajahmundry"
+    },
+    "12025": {
+        "name": "Shatabdi Express",
+        "from": "Hyderabad",
+        "to": "Pune",
+        "status": "On Time",
+        "location": "Near Solapur"
+    }
+}
